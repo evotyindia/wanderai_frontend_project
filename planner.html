@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Trip - WanderAI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="assets/logo.png" alt="WanderAI" height="32"
+                    class="me-2">WanderAI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="planner.html">Plan Trip</a></li>
+                    <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+                    <li class="nav-item dropdown ms-3">
+                        <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle"
+                            id="dropdownUser1" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="https://ui-avatars.com/api/?name=John+Doe&background=008080&color=fff" alt="mdo"
+                                width="32" height="32" class="rounded-circle me-2">
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end text-small shadow" aria-labelledby="dropdownUser1">
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="index.html">Sign out</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container" style="margin-top: 100px; margin-bottom: 50px;">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card-custom animate-fade-in">
+                    <div class="card-body p-5">
+                        <h2 class="text-title mb-4 text-center">Create Your Dream Itinerary</h2>
+                        <form action="itinerary.html">
+                            <!-- Destination -->
+                            <div class="mb-4">
+                                <label for="destination" class="form-label text-title">Where do you want to go?</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light"><i class="bi bi-geo-alt"></i></span>
+                                    <input type="text" class="input-custom" id="destination"
+                                        placeholder="e.g., Rome, Italy" required>
+                                </div>
+                            </div>
+
+                            <!-- Dates -->
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label for="startDate" class="form-label text-title">Start Date</label>
+                                    <input type="date" class="input-custom" id="startDate" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="endDate" class="form-label text-title">End Date</label>
+                                    <input type="date" class="input-custom" id="endDate" required>
+                                </div>
+                            </div>
+
+                            <!-- Budget -->
+                            <div class="mb-4">
+                                <label class="form-label text-title">Budget Range</label>
+                                <div class="row g-3">
+                                    <div class="col-4">
+                                        <input type="radio" class="btn-check" name="budget" id="budget1"
+                                            autocomplete="off" checked>
+                                        <label class="btn btn-custom-outline w-100" for="budget1">$ Budget</label>
+                                    </div>
+                                    <div class="col-4">
+                                        <input type="radio" class="btn-check" name="budget" id="budget2"
+                                            autocomplete="off">
+                                        <label class="btn btn-custom-outline w-100" for="budget2">$$ Standard</label>
+                                    </div>
+                                    <div class="col-4">
+                                        <input type="radio" class="btn-check" name="budget" id="budget3"
+                                            autocomplete="off">
+                                        <label class="btn btn-custom-outline w-100" for="budget3">$$$ Luxury</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Interests -->
+                            <div class="mb-4">
+                                <label class="form-label text-title">Interests (Select all that apply)</label>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <input type="checkbox" class="btn-check" id="int1" autocomplete="off">
+                                    <label class="btn btn-custom-outline rounded-pill btn-sm" for="int1">History</label>
+
+                                    <input type="checkbox" class="btn-check" id="int2" autocomplete="off">
+                                    <label class="btn btn-custom-outline rounded-pill btn-sm" for="int2">Food &
+                                        Dining</label>
+
+                                    <input type="checkbox" class="btn-check" id="int3" autocomplete="off">
+                                    <label class="btn btn-custom-outline rounded-pill btn-sm" for="int3">Nature</label>
+
+                                    <input type="checkbox" class="btn-check" id="int4" autocomplete="off">
+                                    <label class="btn btn-custom-outline rounded-pill btn-sm"
+                                        for="int4">Nightlife</label>
+
+                                    <input type="checkbox" class="btn-check" id="int5" autocomplete="off">
+                                    <label class="btn btn-custom-outline rounded-pill btn-sm"
+                                        for="int5">Shopping</label>
+
+                                    <input type="checkbox" class="btn-check" id="int6" autocomplete="off">
+                                    <label class="btn btn-custom-outline rounded-pill btn-sm" for="int6">Art &
+                                        Museums</label>
+                                </div>
+                            </div>
+
+                            <!-- Submit -->
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-custom-primary btn-lg py-3">Generate Itinerary <i
+                                        class="bi bi-stars ms-2"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

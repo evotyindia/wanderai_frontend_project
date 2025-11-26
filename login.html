@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - WanderAI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <!-- Simplified Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="assets/logo.png" alt="WanderAI" height="32"
+                    class="me-2">WanderAI</a>
+            <a href="index.html" class="btn btn-custom-outline btn-sm">Back to Home</a>
+        </div>
+    </nav>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>Welcome Back</h2>
+                <p class="text-muted-custom">Login to continue planning your trip</p>
+            </div>
+            <form action="planner.html">
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email Address</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light border-end-0"><i class="bi bi-envelope"></i></span>
+                        <input type="email" class="input-custom border-start-0 ps-0" id="email"
+                            placeholder="name@example.com" required>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light border-end-0"><i class="bi bi-lock"></i></span>
+                        <input type="password" class="input-custom border-start-0 ps-0" id="password"
+                            placeholder="Enter your password" required>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="remember">
+                        <label class="form-check-label small" for="remember">Remember me</label>
+                    </div>
+                    <a href="#" class="small text-decoration-none">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-custom-primary w-100 py-2 mb-3">Sign In</button>
+
+                <div class="text-center text-muted-custom small mb-3">OR</div>
+
+                <button type="button" class="btn btn-custom-outline w-100 py-2 mb-3">
+                    <i class="bi bi-google me-2"></i> Continue with Google
+                </button>
+
+                <div class="text-center small">
+                    Don't have an account? <a href="signup.html" class="text-subtitle text-decoration-none">Sign
+                        Up</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
